@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Skills"
+  short_description: "Read, compare, and organize research papers in an Obsidian vault"
+  default_prompt: "Use this skill to read research paper PDFs, compare paper notes, create concept notes, summarize topics, or run the full workflow in a research vault."
